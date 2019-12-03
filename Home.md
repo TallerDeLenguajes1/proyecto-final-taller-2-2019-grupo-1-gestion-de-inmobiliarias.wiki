@@ -1,4 +1,4 @@
-`# Sistema Informático de Gestión de Inmuebles`
+# Sistema Informático de Gestión de Inmuebles
 ***
 
 
@@ -6,6 +6,8 @@
 ###          Penalba Arnau, Juan Carlos
 ###          Sanagua, María Tatiana
 
+
+***
 
 ### Introducción
 
