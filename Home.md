@@ -15,7 +15,7 @@ Se desea crear una aplicación que permita gestionar inmuebles que se encuentran
 
 El sistema de gestión administra propiedades de distinto tipo y de cada una se guardan distintos datos. Los tipos de propiedades son: terrenos, propiedades en construcción y propiedades habitables. De todas se debe indicar la superficie, la dirección, el estado (en alquiler, en venta o no disponible) y el precio, de las propiedades se debe indicar cantidad de habitaciones, baños, cocheras, suites que tiene o tendrá. De las propiedades en construcción se debe indicar en qué etapa de la construcción está y la fecha en que estará habitable. Además se almacena los datos de contacto (mail, teléfono, dirección). Si el contacto es una inmobiliaria se almacena además su sitio web. De los dueños particulares se almacena los horarios en los que se pueden realizar consultas sobre la propiedad. Dada una propiedad se debe poder listar toda la información asociada a ella. El precio de una propiedad varía si el contacto de la propiedad es una inmobiliaria. El sistema almacena también la información de los posibles clientes (nombre, mail, teléfono).
 
-Desarrollo del sistema
+### Desarrollo del sistema
 
 ***
 
