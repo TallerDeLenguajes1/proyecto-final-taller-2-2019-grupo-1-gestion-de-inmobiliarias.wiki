@@ -52,19 +52,25 @@ _Mostrar Inmueble:_ si se selecciona en la ventana principal cliente de la lista
 
 ***
 
-### Otras funcionalidades
+### Funcionalidades
 
 
 •Control de campos llenos: en todas las ventanas que requieran completar campos se hace un control para que todos los campos estén llenos con el tipo de dato correcto, en caso contrario se muestra un mensaje de alerta que dice “Faltan campos”.
 
-•Limpieza de campos: en las ventanas de registro tanto de clientes como de propietarios donde pide rellenar con datos personales, una vez realizado el registro, ésos datos se borran de los casilleros.
+•Limpieza de campos: en las ventanas de registro de clientes, de propietarios, creación de terrenos, creación de propiedades donde pide rellenar con datos, una vez realizado el registro mediante el botón registrar/crear, ésos datos se borran de los casilleros para evitar redundancia en los registros y facilitar crear,con los campos vacios, un nuevo usuario, terreno, etc.
 
 •Botón Cancelar: todas las ventanas cuentan con un botón para cancelar la operación y cerrar la ventana actual.
 
 •Try catch: los métodos que trabajan con base de datos cuentan con la función de Excepción try catch, si pueden conectar con la base de datos realizan una acción específica (ingresar datos, modificar datos, seleccionar datos de la base de datos, etc), en caso contrario muestran un mensaje de que hubo un error. 
 
-•Manejo de base de datos: métodos para conectar y desconectar con la base de datos, métodos para ingresar datos, modificar datos, borrar datos, etc. 
+•Manejo de base de datos: métodos para conectar y desconectar con la base de datos, métodos para ingresar datos, modificar datos, borrar datos, etc. Creamos un proyecto Acceso a datos cuyas clases son las encargadas de hacer las consultas a la base de datos dependiendo del tipo de objeto. Usamos el motor de base de datos MySql ya que es una herramienta gratuita y open source que nos brinda la empresa Oracle.
 
-•Exportar hacia archivo Excel: los usuarios podrán exportar a un archivo Excel la información de los inmuebles de su lista.
+•Exportar hacia archivo Excel: los usuarios podrán exportar a un archivo Excel la información de los inmuebles de su lista. Mediante un cuadro de diálogo podrá elegir la ruta y el nombre del archivo. Esto e hizo usando la librería SaveFileDialog que se encuentra en el espacio de nombre Forms que viene incorporado con el Framework usado. Decidimos exportar desde un data grid ya que este tiene un formato parecido al de Excel que nos facilitó realizar una copia de los datos y guardarlos en un archivo .xls (extensión de Excel).
 
-•Aplicación de Nlog: se utiliza la función de Nlog para registrar eventos de la aplicación e ir guardando información de la misma.
+•Aplicación de Nlog: se utiliza la librería Nlog para registrar eventos de la aplicación e ir guardando información de la misma. Por ejemplo en la ventana de logueo se guarda con fecha y hora los usuarios que se loguearon satisfactoriamente y aquellos que pusieron mal un campo, esto lo utilizamos como mecanismo de defensa para saber si alguien intento ingresar probando contraseñas al azar. Otro uso de Nlog fue para registrar en un archivo de texto los errores capturados en los try catch.
+
+•Acción de la tecla Enter: en la ventana de logueo, una vez ingresados los campos, apretando la tecla enter se acciona el evento click del botón ingresar.
+
+•Foco: cuando se abre la ventana de logueo el foco se coloca en el primer casillero para empezar a escribir.
+
+•Instalador: nos da la funcionalidad de crear un instalador para que sea portable la aplicación para sistemas operativos windows.
